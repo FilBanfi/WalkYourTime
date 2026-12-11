@@ -1,0 +1,111 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+
+android {
+    namespace = "com.filbanfi.walkyourtime"
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = "com.filbanfi.walkyourtime"
+        minSdk = 26
+        targetSdk = 37
+
+        versionCode = 20261122
+        versionName = "2.0"
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildFeatures {
+        buildConfig = true
+        compose = true
+    }
+
+    // composeOptions non è più necessario con il plugin org.jetbrains.kotlin.plugin.compose:
+    // la versione del compilatore Compose viene gestita automaticamente.
+
+    buildTypes {
+        release {
+            minifyEnabled = true
+            shrinkResources = true
+            proguardFiles(
+                    getDefaultProguardFile('proguard-android-optimize.txt'),
+                    'proguard-rules.pro'
+            )
+        }
+        debug {
+            minifyEnabled = false
+            shrinkResources = false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    packaging {
+        resources.excludes.add("/META-INF/AL2.0")
+        resources.excludes.add("/META-INF/LGPL2.1")
+    }
+}
+
+kotlin {
+    jvmToolchain(17)
+}
+
+dependencies {
+    // Core Android / Kotlin
+    implementation "androidx.core:core-ktx:1.19.1"
+    implementation "androidx.appcompat:appcompat:1.8.0"
+
+    // Material 3 (Views — necessario per DynamicColors in App.kt)
+    implementation "com.google.android.material:material:1.14.0"
+
+    // Health Connect
+    implementation "androidx.health.connect:connect-client:1.1.0"
+
+    // Coroutines
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0"
+
+    // Lifecycle
+    implementation "androidx.lifecycle:lifecycle-runtime-ktx:2.11.0"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0"
+    implementation "androidx.lifecycle:lifecycle-service:2.11.0"
+
+    // Annotation
+    implementation "androidx.annotation:annotation:1.11.0"
+
+    // Jetpack Compose BOM
+    implementation platform("androidx.compose:compose-bom:2026.09.00")
+
+    // Jetpack Compose core (versioni gestite dal BOM)
+    implementation "androidx.activity:activity-compose:1.13.0"
+    implementation "androidx.compose.ui:ui"
+    implementation "androidx.compose.ui:ui-tooling-preview"
+    implementation "androidx.compose.material3:material3"
+    implementation "androidx.compose.foundation:foundation"
+    implementation "androidx.compose.material:material-icons-extended"
+    
+    // Graphics Shapes (per squircle e forme organiche M3 Expressive)
+    implementation "androidx.graphics:graphics-shapes:1.1.0"
+
+    // Debug Compose tooling
+    debugImplementation "androidx.compose.ui:ui-tooling"
+    debugImplementation "androidx.compose.ui:ui-test-manifest"
+
+    // Testing
+    testImplementation "junit:junit:4.13.2"
+    androidTestImplementation "androidx.test.ext:junit:1.3.0"
+    androidTestImplementation "androidx.test.espresso:espresso-core:3.7.0"
+    androidTestImplementation platform("androidx.compose:compose-bom:2026.09.00")
+    androidTestImplementation "androidx.compose.ui:ui-test-junit4"
+
+    // ── Dipendenze rimosse in v0.4.0 (mai usate, da aggiungere quando servono) ──
+    // Room:        androidx.room:room-runtime / room-ktx / room-compiler (+ ksp plugin)
+    // DataStore:   androidx.datastore:datastore-preferences
+    // WorkManager: androidx.work:work-runtime-ktx
+    // Timber:      com.jakewharton.timber:timber
+}

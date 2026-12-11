@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d новое уведомление</item>
+    <item quantity="few">%d новых уведомления</item>
+    <item quantity="many">%d новых уведомлений</item>
+    <item quantity="other">%d нового уведомления</item>
+  </plurals>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Перейти на главный экран"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Перейти вверх"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Ещё"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Готово"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Показать все"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Выберите приложение"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"ВЫКЛ"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"ВКЛ"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt +"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl +"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"Delete"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"Ввод"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Fn +"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta +"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Shift +"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"Пробел"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym +"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Меню +"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Введите запрос"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Удалить запрос"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Поисковый запрос"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Поиск"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Отправить запрос"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Голосовой поиск"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Поделиться с помощью"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Поделиться с помощью <xliff:g id="APPLICATION_NAME">%s</xliff:g>"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Свернуть"</string>
+    <string name="acc_note_xiaomi">⚠ On some MIUI versions you may also need to allow WalkYourTime under Security → Manage apps.</string>
+    <string name="acc_step_huawei_1">1. Tap \"Open Settings\" above</string>
+    <string name="acc_step_huawei_2">2. Tap Accessibility → More accessibility settings → Installed services</string>
+    <string name="acc_step_huawei_3">3. Find WalkYourTime and toggle it ON</string>
+    <string name="acc_step_motorola_1">1. Tap \"Open Settings\" above</string>
+    <string name="acc_step_motorola_2">2. Tap Accessibility → Installed apps</string>
+    <string name="acc_step_motorola_3">3. Find WalkYourTime and toggle it ON</string>
+    <string name="acc_step_oneplus_1">1. Tap \"Open Settings\" above</string>
+    <string name="acc_step_oneplus_2">2. Tap Accessibility → Downloaded apps</string>
+    <string name="acc_step_oneplus_3">3. Find WalkYourTime and toggle it ON</string>
+    <string name="acc_step_oppo_1">1. Tap \"Open Settings\" above</string>
+    <string name="acc_step_oppo_2">2. Tap Accessibility → Installed services</string>
+    <string name="acc_step_oppo_3">3. Find WalkYourTime and toggle it ON</string>
+    <string name="acc_step_samsung_1">1. Tap \"Open Settings\" above</string>
+    <string name="acc_step_samsung_2">2. Tap Accessibility → Installed apps</string>
+    <string name="acc_step_samsung_3">3. Find WalkYourTime and toggle it ON</string>
+    <string name="acc_step_sony_1">1. Tap \"Open Settings\" above</string>
+    <string name="acc_step_sony_2">2. In the list, find and tap WalkYourTime</string>
+    <string name="acc_step_sony_3">3. Toggle the service ON and confirm</string>
+    <string name="acc_step_stock_1">1. Tap \"Open Settings\" above</string>
+    <string name="acc_step_stock_2">2. Look for \"Installed apps\" or \"Downloaded apps\"</string>
+    <string name="acc_step_stock_3">3. Find WalkYourTime and toggle it ON</string>
+    <string name="acc_step_vivo_1">1. Tap \"Open Settings\" above</string>
+    <string name="acc_step_vivo_2">2. Tap Accessibility → Installed services</string>
+    <string name="acc_step_vivo_3">3. Find WalkYourTime and toggle it ON</string>
+    <string name="acc_step_xiaomi_1">1. Tap \"Open Settings\" above</string>
+    <string name="acc_step_xiaomi_2">2. Tap Accessibility → Downloaded apps</string>
+    <string name="acc_step_xiaomi_3">3. Find WalkYourTime and toggle it ON</string>
+    <string name="accessibility_dialog_cancel">Decline</string>
+    <string name="accessibility_dialog_checkbox">I have read and agree to the use of the AccessibilityService API</string>
+    <string name="accessibility_dialog_confirm">Agree &amp; Turn On</string>
+    <string name="accessibility_dialog_message">WalkYourTime requires the AccessibilityService API to deliver its core functionality:
+
+• App Detection &amp; Screen Time Limits: It detects the package name of the active foreground app solely to verify if your earned screen time has expired and display the block screen if needed.
+
+• Privacy First: It DOES NOT read, inspect, collect, or store what you type or view (no keystrokes, no passwords, no personal messages or screen content).
+
+• No Data Sharing: No personal or sensitive data is ever collected, stored, or transmitted to any server or third party. Everything stays strictly on your device.
+
+• Full User Control: This permission is optional. You can disable it at any time directly in your device\'s Accessibility settings.</string>
+    <string name="accessibility_dialog_title">Accessibility Service Disclosure</string>
+    <string name="accessibility_service_description">Обнаруживает активные приложения на переднем плане, чтобы обеспечить соблюдение ограничений времени использования экрана и блокировать выбранные приложения по истечении времени. Никакие персональные данные не читаются, не собираются и не передаются.</string>
+    <string name="android_12_plus">Android 12+</string>
+    <string msgid="8719607706653693137" name="androidx_compose_foundation_autofill">"Автозаполнение"</string>
+    <string msgid="1150566100598813236" name="androidx_compose_ui_autofill">"Автозаполнение"</string>
+    <string name="anniversary_beta_message">Сегодня мы отмечаем %1$d лет с момента запуска самой первой беты WalkYourTime (20 сентября 2025 г.).\n\nСпасибо, что вы с нами!</string>
+    <string name="anniversary_beta_title">Годовщина беты! 🎂</string>
+    <string name="anniversary_stable_message">Сегодня исполняется %1$d лет с тех пор, как WalkYourTime стал стабильным (27 марта 2026 г.).\n\nПродолжайте ходить и зарабатывать свое время!</string>
+    <string name="anniversary_stable_title">Годовщина приложения! 🎉</string>
+    <string name="app_info_button">О приложении</string>
+    <string name="app_info_message">WalkYourTime превращает шаги в экранное время: чем больше ходишь, тем больше можешь пользоваться любимыми приложениями.\n\nБлокировка — не наказание, а договор с самим собой. Можно настроить соотношение шагов и минут, выбрать, когда включать блокировку, и свободно пользоваться приложениями, которые считаешь необходимыми.\n\nВсё работает локально. Без аккаунта, без внешних серверов.</string>
+    <string name="app_info_title">Что такое WalkYourTime?</string>
+    <string name="app_name">WalkYourTime</string>
+    <string name="back_to_app">Вернуться в приложение</string>
+    <string name="blocked_message">Заслуженный отдых! 🚶\nЭкранное время закончилось.\nСделай несколько шагов и сразу возвращайся.</string>
+    <string name="blocked_steps_subtitle">Каждый шаг превращается в секунды экранного времени. Давай!</string>
+    <string name="blocked_steps_title">Как разблокировать</string>
+    <string name="blocking_off">Блокировка выключена</string>
+    <string name="blocking_on">Блокировка включена</string>
+    <string name="bottomsheet_action_collapse">Свернуть</string>
+    <string name="bottomsheet_action_collapse_description">Свернуть нижний экран</string>
+    <string name="bottomsheet_action_expand">Развернуть</string>
+    <string name="bottomsheet_action_expand_description">Развернуть нижний экран</string>
+    <string name="bottomsheet_action_expand_halfway">Развернуть наполовину</string>
+    <string name="bottomsheet_action_half_expand_description">Развернуть нижний экран наполовину</string>
+    <string name="bottomsheet_drag_handle_content_description">Маркер перемещения</string>
+    <string name="bottomsheet_state_collapsed">Свернуто</string>
+    <string name="bottomsheet_state_expanded">Развернуто</string>
+    <string name="bottomsheet_state_half_expanded">Развернуто наполовину</string>
+    <string name="brand_huawei">Huawei / Honor</string>
+    <string name="brand_motorola">Motorola</string>
+    <string name="brand_oneplus">OnePlus</string>
+    <string name="brand_oppo">OPPO / Realme</string>
+    <string name="brand_samsung">Samsung</string>
+    <string name="brand_sony">Sony</string>
+    <string name="brand_stock">Другой Android</string>
+    <string name="brand_vivo">Vivo</string>
+    <string name="brand_xiaomi">Xiaomi / POCO</string>
+    <string name="btn_back_home">Back Home</string>
+    <string name="btn_back_to_app">Вернуться в приложение</string>
+    <string name="btn_back_to_walkyourtime">Back to WalkYourTime</string>
+    <string name="btn_close">Закрыть</string>
+    <string name="btn_connect_health">Подключить Health Connect</string>
+    <string name="btn_continue">Готово</string>
+    <string name="btn_export_json">Экспорт JSON</string>
+    <string name="btn_finish">Finish</string>
+    <string name="btn_got_it">Got it</string>
+    <string name="btn_grant">Открыть настройки</string>
+    <string name="btn_health_connect">Подключить Health Connect</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_open_settings">Open Settings</string>
+    <string name="btn_skip">Пропустить</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Ответить"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Видео"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Отклонить"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Завершить"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Входящий вызов"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Текущий вызов"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Фильтрация входящего вызова"</string>
+    <string name="character_counter_content_description">Введено символов: %1$d из %2$d</string>
+    <string name="character_counter_overflowed_content_description">Превышено ограничение на количество символов (%1$d из %2$d)</string>
+    <string name="clear_text_end_icon_content_description">Очистить текстовое поле</string>
+    <string msgid="406453423630273620" name="close_drawer">"Закрыть меню навигации"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"Закрыть лист"</string>
+    <string name="connect_garmin_connect">Garmin Connect</string>
+    <string name="connect_health_connect">Health Connect</string>
+    <string name="connect_huawei_health">Huawei Health</string>
+    <string name="debug_app_version">Версия приложения</string>
+    <string name="debug_build_number">Номер сборки</string>
+    <string name="debug_codename">Кодовое имя</string>
+    <string name="debug_device">Устройство</string>
+    <string name="debug_installer">Источник установки</string>
+    <string name="debug_os">Версия Android</string>
+    <string msgid="8038256446254964252" name="default_error_message">"Неправильный ввод"</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"Всплывающее окно"</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"Раскрывающееся меню"</string>
+    <string name="enable_steps">Включить шагомер</string>
+    <string name="error_a11y_label">Ошибка: недопустимое значение</string>
+    <string name="error_icon_content_description">Ошибка</string>
+    <string name="exposed_dropdown_menu_content_description">Показать раскрывающееся меню</string>
+    <string name="goal_achieved">Отлично! На сегодня хватит ходьбы.</string>
+    <string name="hc_btn_download">Download Health Connect app</string>
+    <string name="hc_btn_grant_permissions">Grant Health Connect Permissions</string>
+    <string name="hc_btn_open_settings">Open Health Connect Settings</string>
+    <string name="hc_companion_warning">💡 Remind to enable Health Connect sync inside your pedometer / smartwatch companion app (e.g., Samsung Health, Garmin Connect, Fitbit)!</string>
+    <string name="hc_dialog_subtitle">Sync steps from external pedometers, smartwatches, and fitness apps (Google Fit, Samsung Health, Garmin, Fitbit, etc.).</string>
+    <string name="hc_dialog_title">Health Connect Integration</string>
+    <string name="hc_enable_source_subtitle">Only one step source active at a time (Health Connect OR Phone Pedometer).</string>
+    <string name="hc_enable_source_title">Use Health Connect as step source</string>
+    <string name="hc_source_active">Active step source</string>
+    <string name="hc_source_health_connect">Health Connect (Smartwatch / External)</string>
+    <string name="hc_source_phone">Phone Pedometer</string>
+    <string name="health_error">Ошибка Health Connect: %1$s</string>
+    <string name="health_not_available">Health Connect недоступен на этом устройстве.</string>
+    <string name="health_rationale_desc">WalkYourTime считывает количество шагов из Health Connect, чтобы рассчитать, сколько экранного времени вы заработали ходьбой.\n\nДанные о шагах остаются на вашем устройстве и никогда не передаются третьим лицам. Доступ к другим данным о здоровье не осуществляется.</string>
+    <string name="health_rationale_privacy_btn">Прочитайте нашу Политику конфиденциальности</string>
+    <string name="health_rationale_title">Зачем WalkYourTime нужен доступ к вашим шагам?</string>
+    <string name="icon_content_description">Значок диалогового окна</string>
+    <string msgid="6827826412747255547" name="in_progress">"Выполняется"</string>
+    <string msgid="7933458017204019916" name="indeterminate">"Отмечено частично"</string>
+    <string name="integration_coming_soon">Скоро в следующем обновлении.</string>
+    <string name="integrations_header">Интеграции</string>
+    <string name="integrations_title">Интеграции здоровья</string>
+    <string name="item_view_role_description">Вкладка</string>
+    <string name="language_selection_title">Выбрать язык</string>
+    <string name="m3_loading_indicator_content_description">Загрузка</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Дополнительное меню</string>
+    <string name="m3_overflow_linear_layout_button_tooltip_text">Ещё</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"Свернуть нижний экран"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"Закрыть нижний экран"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"Маркер перемещения"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"Развернуть нижний экран"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"Нижний экран"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"Введенная дата"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"Введенная дата: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"Дата не соответствует допустимому шаблону: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"Недопустимая дата: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"Дата не входит в допустимый диапазон: %1$s–%2$s"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"Дата"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"Нет"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"Выберите дату"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"Выбранная дата"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"Текущий выбор: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"Переход к %1$s году"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"Нет"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"Прокрутите до более ранних лет"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"Прокрутите до более поздних лет"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"Перейти в режим выбора даты"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"Проведите по экрану, чтобы выбрать год, или нажмите, чтобы вернуться к выбору дня."</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"Перейти в режим ввода текста"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"Перейти к следующему месяцу"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"Перейти к предыдущему месяцу"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"Перейти к выбору года"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"Выберите дату"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"Сегодня"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"Отображаемый выбор года"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"Указан недопустимый диапазон дат."</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"Введите даты"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"День в диапазоне дат"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"Конечная дата"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"Прокрутите до следующего месяца"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"Прокрутите до предыдущего месяца"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"Начальная дата"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"Выберите даты"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"Диалоговое окно"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Свернуто"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Развернуто"</string>
+    <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Показать или скрыть раскрывающееся меню"</string>
+    <string msgid="6072492480528318635" name="m3c_floating_toolbar_collapse">"Свернуть панель инструментов"</string>
+    <string msgid="6880757017246780255" name="m3c_floating_toolbar_expand">"Развернуть панель инструментов"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"Строка поиска"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Закрыть"</string>
+    <string msgid="3868801555855510515" name="m3c_snackbar_pane_title">"Оповещение"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"Подсказки показаны ниже"</string>
+    <string msgid="409352516511718051" name="m3c_time_input_dialog_title">"Укажите время"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"AM"</string>
+    <string msgid="7412665527536641863" name="m3c_time_picker_dialog_title">"Выберите время"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Часы"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d ч."</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Выбрать час"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"%1$d ч."</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"часы"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"Минуты"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"Выберите минуты"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"%1$d мин."</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"минуты"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"Выбрать AM (до полудня) или PM (после полудня)"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"PM"</string>
+    <string msgid="4145073906612931838" name="m3c_time_picker_toggle_keyboard">"Указать время, используя режим ввода текста"</string>
+    <string msgid="8841786098195101324" name="m3c_time_picker_toggle_touch">"Выбрать время, используя режим часов"</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Показать подсказку"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Подсказка"</string>
+    <string msgid="6564222473543418073" name="m3c_wide_navigation_rail_close_rail">"Закрыть боковую панель"</string>
+    <string msgid="8350283435461615411" name="m3c_wide_navigation_rail_pane_title">"Боковая панель навигации"</string>
+    <string name="main_blocking_description">При включённой блокировке приложения останавливаются, когда время заканчивается.</string>
+    <string name="main_blocking_off">Блокировка выключена · нажми для включения</string>
+    <string name="main_blocking_on">Блокировка включена · нажми для выключения</string>
+    <string name="main_ratio_hint">Меньше = проще · Больше = больше вызов</string>
+    <string name="main_ratio_title">Твоя формула</string>
+    <string name="main_ratio_value">%1$d шагов → 1 минута</string>
+    <string name="main_remaining_time_subtitle">Ходи, чтобы зарабатывать больше</string>
+    <string name="main_remaining_time_title">Твоё свободное время</string>
+    <string name="main_steps_today_title">Шаги за сегодня</string>
+    <string name="main_steps_today_value">%1$d шагов</string>
+    <string name="mascot_description">Твой талисман подбадривает тебя идти.</string>
+    <string name="mascot_tired_description">Твой талисман предлагает сделать паузу.</string>
+    <string name="material_clock_toggle_content_description">Выберите AM (до полудня) или PM (после полудня)</string>
+    <string name="material_hour_24h_suffix">%1$s ч.</string>
+    <string name="material_hour_selection">Выберите час</string>
+    <string name="material_hour_suffix">%1$s ч.</string>
+    <string name="material_minute_selection">Выберите минуты</string>
+    <string name="material_minute_suffix">%1$s мин.</string>
+    <string name="material_slider_range_end">Конец диапазона</string>
+    <string name="material_slider_range_start">Начало диапазона</string>
+    <string name="material_slider_value">Значение</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Чтобы ввести время, перейдите в режим часов.</string>
+    <string name="material_timepicker_clock_mode_tooltip">Перейти в режим часов</string>
+    <string name="material_timepicker_hour">Час</string>
+    <string name="material_timepicker_hour_error">Укажите от 1 до 12 ч.</string>
+    <string name="material_timepicker_hour_error_24h">Укажите от 0 до 23 ч.</string>
+    <string name="material_timepicker_minute">Минуты</string>
+    <string name="material_timepicker_minute_error">Укажите от 0 до 59 мин.</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Выбор времени</string>
+    <string name="material_timepicker_text_input_mode_description">Чтобы ввести время, перейдите в режим ввода текста.</string>
+    <string name="material_timepicker_text_input_mode_tooltip">Перейти в режим ввода текста</string>
+    <string name="mtrl_badge_numberless_content_description">Новое уведомление</string>
+    <string name="mtrl_button_collapsed_content_description">Свернуто</string>
+    <string name="mtrl_button_expanded_content_description">Развернуто</string>
+    <string name="mtrl_button_overflow_icon_content_description">Дополнительное меню</string>
+    <string name="mtrl_button_snackbar_close_content_description">Закрыть</string>
+    <string name="mtrl_checkbox_state_description_checked">Флажок установлен.</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Флажки установлены частично.</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Флажок не установлен.</string>
+    <string name="mtrl_chip_close_icon_content_description">Удалить \"%1$s\"</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns1:ignore="PluralsCandidate">Новых уведомлений больше %1$d</string>
+    <string name="mtrl_picker_a11y_next_month">Перейти к следующему месяцу</string>
+    <string name="mtrl_picker_a11y_prev_month">Перейти к предыдущему месяцу</string>
+    <string name="mtrl_picker_announce_current_range_selection">Выбранная дата начала: %1$s. Выбранная дата окончания: %2$s.</string>
+    <string name="mtrl_picker_announce_current_selection">Выбранный элемент: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">нет</string>
+    <string name="mtrl_picker_cancel">Отмена</string>
+    <string name="mtrl_picker_confirm">ОК</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Выберите дату</string>
+    <string name="mtrl_picker_date_header_unselected">Выбранная дата</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Дата окончания: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Недействительный формат.</string>
+    <string name="mtrl_picker_invalid_format_example">Пример: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Используйте: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Недопустимый диапазон.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Перейти к текущему году: %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Перейти к %1$d году</string>
+    <string name="mtrl_picker_next_month_tooltip">Следующий месяц</string>
+    <string name="mtrl_picker_out_of_range">Вне диапазона: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Режим просмотра \"Календарь\"</string>
+    <string name="mtrl_picker_pane_title_year_view">Режим просмотра \"Год\"</string>
+    <string name="mtrl_picker_prev_month_tooltip">Предыдущий месяц</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Дата начала – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Дата окончания</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Выберите диапазон дат</string>
+    <string name="mtrl_picker_range_header_unselected">Дата начала – дата окончания</string>
+    <string name="mtrl_picker_save">Сохранить</string>
+    <string name="mtrl_picker_start_date_description">Дата начала: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Дата</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Дата окончания</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Дата начала</string>
+    <string name="mtrl_picker_text_input_day_abbr">д</string>
+    <string name="mtrl_picker_text_input_month_abbr">м</string>
+    <string name="mtrl_picker_text_input_year_abbr">г</string>
+    <string name="mtrl_picker_today_description">Сегодня: %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Перейти в режим выбора дней</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode_tooltip">Перейти в календарь</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Перейти в режим выбора даты</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Перейти в режим ввода текста</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode_tooltip">Перейти в режим ввода текста</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Перейти в режим выбора года</string>
+    <string name="mtrl_timepicker_cancel">Отмена</string>
+    <string name="mtrl_timepicker_confirm">ОК</string>
+    <string msgid="542007171693138492" name="navigation_menu">"Меню навигации"</string>
+    <string name="no_step_sensor">Датчик шагов не найден.</string>
+    <string name="no_time_left">Время вышло 🚶</string>
+    <string msgid="6610465462668679431" name="not_selected">"Не выбрано"</string>
+    <string name="notification_channel_desc">Обновления от фонового шагомера</string>
+    <string name="notification_channel_name">Шагомер активен</string>
+    <string name="notification_text">Каждый шаг считается. Буквально.</string>
+    <string name="notification_text_with_steps">%1$d шагов · %2$d мин заработано</string>
+    <string name="notification_time_ended">Конец</string>
+    <string name="notification_title">WalkYourTime считает шаги</string>
+    <string name="onboarding_acc_auto_detected">Auto-detected</string>
+    <string name="onboarding_acc_brand_note">Tap your device brand for specific instructions:</string>
+    <string name="onboarding_accept_privacy">Понял, поехали!</string>
+    <string name="onboarding_accessibility_description">WalkYourTime использует службу специальных возможностей Android, чтобы определять, какое приложение находится на переднем плане, и блокировать выбранные приложения, когда заработанное экранное время заканчивается. Она не читает то, что вы вводите или просматриваете, и не собирает и не передает никакие данные. Вы можете отключить ее в любое время. Нажмите «Открыть настройки», затем найдите WalkYourTime в разделе «Установленные приложения». Включите его и вернитесь сюда.</string>
+    <string name="onboarding_accessibility_guide_title">Как активировать:</string>
+    <string name="onboarding_accessibility_read_and_accept">Прочитать и принять</string>
+    <string name="onboarding_accessibility_step1">1. Нажмите «Открыть настройки»</string>
+    <string name="onboarding_accessibility_step2">2. Найдите «Установленные приложения»</string>
+    <string name="onboarding_accessibility_step3">3. Выберите WalkYourTime и включите его</string>
+    <string name="onboarding_accessibility_title">Умная\nблокировка</string>
+    <string name="onboarding_already_done">Уже сделано</string>
+    <string name="onboarding_battery_description">Некоторые телефоны ставят фоновые приложения на паузу для экономии батареи.\nЭта настройка гарантирует, что WalkYourTime всегда считает твои шаги, даже в кармане — чтобы ни один шаг не пропал.</string>
+    <string name="onboarding_battery_title">Не останавливайся\nникогда</string>
+    <string name="onboarding_grant_button">Выдать разрешение</string>
+    <string name="onboarding_next">Далее</string>
+    <string name="onboarding_notifications_description">Уведомим, когда время заканчивается или когда заработаешь больше.\nБез рекламы, никогда.</string>
+    <string name="onboarding_notifications_title">Будь\nв курсе</string>
+    <string name="onboarding_open_settings_button">Открыть настройки</string>
+    <string name="onboarding_privacy_description">Без аккаунта. Без сервера.\nВсё остаётся на твоём телефоне, точка.</string>
+    <string name="onboarding_privacy_link">Продолжая, вы принимаете следующую политику конфиденциальности: https://bit.ly/privacy-walkyourtime</string>
+    <string name="onboarding_privacy_title">Только твоё.\nВсегда.</string>
+    <string name="onboarding_ready_description">Отныне каждый шаг считается.\nБуквально.</string>
+    <string name="onboarding_ready_title">Вперёд! 🎉</string>
+    <string name="onboarding_scroll_hint">Scroll for more</string>
+    <string name="onboarding_start_app">Начнём!</string>
+    <string name="onboarding_steps_description">Твои шаги — это топливо: каждый шаг становится экранным временем.\nНам нужно разрешение «Физическая активность» для их подсчёта.\nБез GPS, без маршрутов — только твои общие шаги. Всё остаётся на устройстве.</string>
+    <string name="onboarding_steps_title">Сначала:\nтвои шаги</string>
+    <string name="onboarding_title">Давай всё настроим</string>
+    <string name="onboarding_view_privacy">Посмотреть политику конфиденциальности</string>
+    <string name="onboarding_welcome_description">WalkYourTime превращает твои шаги в минуты экранного времени. Чем больше движешься — тем больше можешь пользоваться телефоном.</string>
+    <string name="onboarding_welcome_title">Ходи.\nЗарабатывай.\nПользуйся.</string>
+    <string name="password_toggle_content_description">Показать пароль</string>
+    <string name="perm_accessibility">Специальные возможности</string>
+    <string name="perm_battery">Батарея</string>
+    <string name="perm_health_denied">Разрешения Health Connect отклонены.</string>
+    <string name="perm_instruction_message">Перейди в настройки, выдай разрешение и возвращайся сюда.</string>
+    <string name="perm_notifications">Уведомления</string>
+    <string name="perm_steps">Шагомер</string>
+    <string name="permission_already_granted">Уже настроено.</string>
+    <string name="permission_denied">Разрешение отклонено. Можно включить позже.</string>
+    <string name="permission_error">Не удалось открыть настройки.</string>
+    <string name="permission_granted">Отлично!</string>
+    <string name="permission_not_needed">Не требуется на этой версии Android.</string>
+    <string msgid="5941395253238309765" name="range_end">"Конец диапазона"</string>
+    <string msgid="7097486360902471446" name="range_start">"Начало диапазона"</string>
+    <string name="remaining_screen_time_hours">%1$dч %2$dмин</string>
+    <string name="remaining_screen_time_label">ЭКРАННОЕ ВРЕМЯ</string>
+    <string name="remaining_screen_time_minutes">%1$d мин</string>
+    <string name="remaining_time_hours_minutes">ещё %1$d ч %2$d мин</string>
+    <string name="remaining_time_minutes">ещё %1$d мин</string>
+    <string name="remaining_time_placeholder">--:--</string>
+    <string name="screen_time_today">%1$d минут экранного времени сегодня.</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Поиск"</string>
+    <string name="searchview_clear_text_content_description">Очистить текстовое поле</string>
+    <string name="searchview_navigation_content_description">Назад</string>
+    <string msgid="6043586758067023" name="selected">"Выбрано"</string>
+    <string name="settings">Настройки</string>
+    <string name="settings_about_section_title">Инфо и поддержка</string>
+    <string name="settings_allowed_apps_description">Системные приложения, такие как Телефон, СМС и Настройки, всегда разрешены.</string>
+    <string name="settings_allowed_apps_title">Разрешённые приложения при блокировке</string>
+    <string name="settings_anti_clone_button">Узнать больше</string>
+    <string name="settings_anti_clone_description">WalkYourTime — независимый проект. Всегда проверяйте, используете ли вы оригинальную версию, чтобы защитить свою конфиденциальность и данные.</string>
+    <string name="settings_anti_clone_title">Остерегайтесь подделок</string>
+    <string name="settings_app_control_title">App Control</string>
+    <string name="settings_appearance_title">Внешний вид</string>
+    <string name="settings_blocking_exceptions">Исключения блокировки</string>
+    <string name="settings_browser_label">Веб-браузеры</string>
+    <string name="settings_camera_label">Системная камера</string>
+    <string name="settings_coming_soon_short">Soon</string>
+    <string name="settings_debug_info_btn">Версия приложения и инфо об устройстве</string>
+    <string name="settings_debug_info_title">Техническая информация</string>
+    <string name="settings_dynamic_notifications_description">Показывать статус в реальном времени в строке состояния (Now Bar) на поддерживаемых устройствах.</string>
+    <string name="settings_dynamic_notifications_title">Динамические уведомления</string>
+    <string name="settings_gallery_label">Системная галерея</string>
+    <string name="settings_language_title">Язык</string>
+    <string name="settings_license_title">Лицензия</string>
+    <string name="settings_messaging_label">Мессенджеры</string>
+    <string name="settings_privacy_title">Политика конфиденциальности</string>
+    <string name="settings_section_app">Приложение</string>
+    <string name="settings_section_support">Поддержка</string>
+    <string name="settings_thanks_title">Авторы и благодарности</string>
+    <string name="settings_theme_mode_selector">Modalità tema</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_title">Настройки</string>
+    <string name="side_sheet_accessibility_pane_title">Боковая панель</string>
+    <string msgid="2792228137354697160" name="snackbar_pane_title">"Оповещение"</string>
+    <string msgid="4139871816613051306" name="state_empty">"Пусто"</string>
+    <string msgid="5834637030682409883" name="state_off">"Отключено"</string>
+    <string msgid="1490883874751719580" name="state_on">"Включено"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">">999"</string>
+    <string name="steps_from_health_connect">Шаги из Health Connect: %1$d</string>
+    <string name="steps_local">%1$d шагов сегодня</string>
+    <string name="steps_needed">Не хватает %1$d шагов</string>
+    <string name="steps_needed_for_minute">%1$d шагов → ещё 1 минута</string>
+    <string name="steps_placeholder">Шагов пока нет</string>
+    <string name="steps_ratio_label">%1$d шагов = 1 минута</string>
+    <string name="steps_ratio_label_default">Сколько шагов за 1 минуту экранного времени?</string>
+    <string name="steps_today_label">ШАГИ СЕГОДНЯ</string>
+    <string name="stop_action">Стоп</string>
+    <string name="support_button_placeholder">Поддержать проект</string>
+    <string name="support_message_placeholder">WalkYourTime — бесплатный независимый проект.\n\nТы можешь помочь, оставив отзыв в Play Store, сообщив об ошибках, предложив идеи или просто поделившись с тем, кому это может понравиться.\n\nБольшое спасибо.</string>
+    <string name="support_title">Поддержать WalkYourTime</string>
+    <string msgid="2561197295334830845" name="switch_role">"Переключатель"</string>
+    <string msgid="1672349317127674378" name="tab">"Вкладка"</string>
+    <string msgid="5946805113151406391" name="template_percent">"Процентов: <xliff:g id="PERCENTAGE">%1$d</xliff:g>."</string>
+    <string name="thanks_dialog_message">Я хотел бы поблагодарить:\n\n• Ассоциацию родителей научного лицея Майорана в Ро за доверие, оказанное проекту, и стипендию, присужденную на его первой презентации, что сделало его одним из проектов-победителей того года.\n\n• Мою маму, которая снова и снова проверяла и исправляла все тексты, переводы и строки во время разработки.\n\n• 12 анонимных тестеров, которые решили протестировать приложение перед его выпуском, предоставив свои ценные отзывы.\n\n• И, конечно же, всех людей, которые решили поддержать проект, загрузив приложение и оставив отзывы в Play Store.</string>
+    <string name="thanks_dialog_title">Особая благодарность</string>
+    <string name="theme_beta_day">BETA Day</string>
+    <string name="theme_beta_dynamic">BETA Dynamic</string>
+    <string name="theme_beta_night">BETA Night</string>
+    <string name="theme_code">Код</string>
+    <string name="theme_ethereal_dynamic">Ethereal Dynamic</string>
+    <string name="theme_ethereal_mint">Ethereal Mint</string>
+    <string name="theme_ethereal_noon">Ethereal Noon</string>
+    <string name="theme_ethereal_void">Ethereal Void</string>
+    <string name="theme_family_accessibility">High Accessibility</string>
+    <string name="theme_family_beta">BETA</string>
+    <string name="theme_family_code">Cyber Code</string>
+    <string name="theme_family_crimson">Crimson Rose</string>
+    <string name="theme_family_cyber">Cyber Neon</string>
+    <string name="theme_family_ethereal">Ethereal</string>
+    <string name="theme_family_forest">Forest Nature</string>
+    <string name="theme_family_frost">Nordic Frost</string>
+    <string name="theme_family_ink">Minimal Ink</string>
+    <string name="theme_family_mocha">Warm Mocha</string>
+    <string name="theme_family_monet">Monet</string>
+    <string name="theme_family_ocean">Ocean Deep</string>
+    <string name="theme_family_sunset">Sunset Amber</string>
+    <string name="theme_forest_craft">Forest Craft</string>
+    <string name="theme_forest_nature">Forest Nature</string>
+    <string name="theme_high_accessibility">Высокая доступность</string>
+    <string name="theme_ink_focus">Ink Focus</string>
+    <string name="theme_mode_auto">Авто</string>
+    <string name="theme_mode_auto_oled">Авто OLED</string>
+    <string name="theme_mode_dark">Тёмная</string>
+    <string name="theme_mode_light">Светлая</string>
+    <string name="theme_mode_oled">OLED</string>
+    <string name="theme_monet_dark">Monet Dark</string>
+    <string name="theme_monet_dynamic">Monet Dynamic</string>
+    <string name="theme_monet_light">Monet Light</string>
+    <string name="theme_selection_title">Выбрать тему</string>
+    <string name="theme_variant_abyss">Abisso</string>
+    <string name="theme_variant_aurora">Aurora</string>
+    <string name="theme_variant_auto_noon">Automatico (Noon)</string>
+    <string name="theme_variant_auto_void">Automatico (Void)</string>
+    <string name="theme_variant_beta_day">Day</string>
+    <string name="theme_variant_beta_night">Night</string>
+    <string name="theme_variant_blush">Cipria</string>
+    <string name="theme_variant_canopy">Chioma</string>
+    <string name="theme_variant_clarity_dark">Scuro Ultra</string>
+    <string name="theme_variant_clarity_light">Chiaro</string>
+    <string name="theme_variant_cyber_void">Cyber Void</string>
+    <string name="theme_variant_deep_woods_void">Woods Void</string>
+    <string name="theme_variant_dusk">Crepuscolo</string>
+    <string name="theme_variant_espresso">Espresso</string>
+    <string name="theme_variant_espresso_void">Espresso Void</string>
+    <string name="theme_variant_frost_void">Frost Void</string>
+    <string name="theme_variant_glacier">Ghiacciaio</string>
+    <string name="theme_variant_graphite">Grafite</string>
+    <string name="theme_variant_ink_void">Ink Void</string>
+    <string name="theme_variant_iris">Iris</string>
+    <string name="theme_variant_laguna">Laguna</string>
+    <string name="theme_variant_latte">Latte</string>
+    <string name="theme_variant_matrix_day">Matrix Giorno</string>
+    <string name="theme_variant_matrix_night">Matrix Notte</string>
+    <string name="theme_variant_meadow">Radura</string>
+    <string name="theme_variant_mint">Mint</string>
+    <string name="theme_variant_neon_night">Notte Neon</string>
+    <string name="theme_variant_noon">Noon</string>
+    <string name="theme_variant_paper">Carta</string>
+    <string name="theme_variant_polar">Polare</string>
+    <string name="theme_variant_ruby">Rubino</string>
+    <string name="theme_variant_ruby_void">Ruby Void</string>
+    <string name="theme_variant_solar_void">Solar Void</string>
+    <string name="theme_variant_terminal_void">Terminal Void</string>
+    <string name="theme_variant_trench_void">Trench Void</string>
+    <string name="theme_variant_void">Void</string>
+    <string name="toast_message">WalkYourTime 2.0 Bufalo</string>
+    <string name="toast_setup_complete">Всё готово! Подвинь курсор, чтобы настроить соотношение шагов за минуту.</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"Подсказка"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"Показать подсказку"</string>
+    <string name="tutorial_final_desc">WalkYourTime is now active. Every step you take will earn you precious screen minutes. Enjoy!</string>
+    <string name="tutorial_final_title">You\'re Ready!</string>
+    <string name="tutorial_home_ratio_desc">Slide to choose how many steps you need for 1 minute of screen time.</string>
+    <string name="tutorial_home_ratio_title">Step 1: Your Effort</string>
+    <string name="tutorial_home_settings_desc">Let\'s open the settings to configure the app to your liking.</string>
+    <string name="tutorial_home_settings_title">Step 2: Customization</string>
+    <string name="tutorial_settings_config_desc">Here you can change themes, language, and choose which apps are always allowed.</string>
+    <string name="tutorial_settings_config_title">Step 3: Personalize</string>
+    <string name="tutorial_settings_control_desc">If you ever need to stop the blocking, you can find the switch here at the bottom.</string>
+    <string name="tutorial_settings_control_title">Step 4: Manual Override</string>
+    <string name="tutorial_settings_integrations_desc">Подключите Google Health Connect или синхронизируйте поддерживаемые смарт-часы и фитнес-трекеры для автоматического учета шагов.</string>
+    <string name="tutorial_settings_integrations_title">Шаг 4: Health Connect и смарт-устройства</string>
+</resources>

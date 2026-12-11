@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.filbanfi.walkyourtime.app-mergeReleaseResources-50:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "/home/filbanfi/.gradle/caches/9.6.0/transforms/d40449f79097e3fdcd4fca9b49bc2aaa/transformed/appcompat-1.8.0/res/values-ldltr-v21/values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}

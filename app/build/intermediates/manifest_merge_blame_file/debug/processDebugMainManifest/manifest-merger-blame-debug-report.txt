@@ -1,0 +1,450 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.filbanfi.walkyourtime"
+4    android:versionCode="20261122"
+5    android:versionName="2.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="26"
+8-->INJECTED
+9        android:targetSdkVersion="37" />
+9-->INJECTED
+10
+11    <queries>
+11-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:5:5-55:15
+12
+13        <!-- Intent usati da Health Connect -->
+14        <package android:name="com.google.android.apps.healthdata" />
+14-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:7:9-70
+14-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:7:18-67
+15
+16        <intent>
+16-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:8:9-10:18
+17            <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE" />
+17-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:9:13-88
+17-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:9:21-85
+18        </intent>
+19        <intent>
+19-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:11:9-13:18
+20            <action android:name="androidx.health.ACTION_MANAGE_HEALTH_PERMISSIONS" />
+20-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:12:13-87
+20-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:12:21-84
+21        </intent>
+22        <!-- Per rilevare il launcher di default -->
+23        <intent>
+23-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:15:9-18:18
+24            <action android:name="android.intent.action.MAIN" />
+24-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:13-65
+24-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:21-62
+25
+26            <category android:name="android.intent.category.HOME" />
+26-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:17:13-69
+26-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:17:23-66
+27        </intent>
+28        <!-- Per rilevare l'app SMS di default -->
+29        <intent>
+29-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:20:9-23:18
+30            <action android:name="android.intent.action.SENDTO" />
+30-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:21:13-67
+30-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:21:21-64
+31
+32            <data android:scheme="smsto" />
+32-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:22:13-44
+32-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:22:19-41
+33        </intent>
+34        <!-- Per rilevare le fotocamere -->
+35        <intent>
+35-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:25:9-27:18
+36            <action android:name="android.media.action.IMAGE_CAPTURE" />
+36-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:26:13-73
+36-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:26:21-70
+37        </intent>
+38        <intent>
+38-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:28:9-30:18
+39            <action android:name="android.media.action.STILL_IMAGE_CAMERA" />
+39-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:29:13-78
+39-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:29:21-75
+40        </intent>
+41        <intent>
+41-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:31:9-34:18
+42            <action android:name="android.intent.action.MAIN" />
+42-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:13-65
+42-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:21-62
+43
+44            <category android:name="android.intent.category.APP_CAMERA" />
+44-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:33:13-75
+44-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:33:23-72
+45        </intent>
+46        <!-- Per rilevare i browser -->
+47        <intent>
+47-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:36:9-40:18
+48            <action android:name="android.intent.action.VIEW" />
+48-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:37:13-65
+48-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:37:21-62
+49
+50            <category android:name="android.intent.category.BROWSABLE" />
+50-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:38:13-74
+50-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:38:23-71
+51
+52            <data android:scheme="https" />
+52-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:22:13-44
+52-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:22:19-41
+53        </intent>
+54        <intent>
+54-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:41:9-44:18
+55            <action android:name="android.intent.action.MAIN" />
+55-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:13-65
+55-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:21-62
+56
+57            <category android:name="android.intent.category.APP_BROWSER" />
+57-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:43:13-76
+57-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:43:23-73
+58        </intent>
+59        <!-- Per rilevare le gallerie -->
+60        <intent>
+60-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:46:9-49:18
+61            <action android:name="android.intent.action.VIEW" />
+61-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:37:13-65
+61-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:37:21-62
+62
+63            <data android:mimeType="image/*" />
+63-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:22:13-44
+63-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:48:19-45
+64        </intent>
+65        <!-- Per rilevare le app di messaggistica -->
+66        <intent>
+66-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:51:9-54:18
+67            <action android:name="android.intent.action.MAIN" />
+67-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:13-65
+67-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:21-62
+68
+69            <category android:name="android.intent.category.APP_MESSAGING" />
+69-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:53:13-78
+69-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:53:23-75
+70        </intent>
+71    </queries>
+72
+73    <!-- Funzionalità Hardware -->
+74    <uses-feature
+74-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:58:5-97
+75        android:name="android.hardware.sensor.stepcounter"
+75-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:58:19-69
+76        android:required="false" />
+76-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:58:70-94
+77    <uses-feature
+77-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:59:5-98
+78        android:name="android.hardware.sensor.stepdetector"
+78-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:59:19-70
+79        android:required="false" />
+79-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:59:71-95
+80
+81    <!-- Permessi base attività / notifiche / servizio foreground -->
+82    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+82-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:62:5-79
+82-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:62:22-76
+83    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+83-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:63:5-77
+83-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:63:22-74
+84    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+84-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:64:5-65:51
+84-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:64:22-74
+85    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_HEALTH" />
+85-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:66:5-84
+85-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:66:22-81
+86    <uses-permission android:name="android.permission.WAKE_LOCK" />
+86-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:67:5-68
+86-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:67:22-65
+87    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
+87-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:68:5-86
+87-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:68:22-83
+88    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+88-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:69:5-95
+88-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:69:22-92
+89
+90    <!-- Health Connect Permissions -->
+91    <uses-permission android:name="android.permission.health.READ_STEPS" />
+91-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:72:5-76
+91-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:72:22-73
+92
+93    <permission
+93-->[androidx.core:core:1.19.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/0cd0f1dc5495675a6d38b654bae3c347/transformed/core-1.19.1/AndroidManifest.xml:22:5-24:47
+94        android:name="com.filbanfi.walkyourtime.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+94-->[androidx.core:core:1.19.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/0cd0f1dc5495675a6d38b654bae3c347/transformed/core-1.19.1/AndroidManifest.xml:23:9-81
+95        android:protectionLevel="signature" />
+95-->[androidx.core:core:1.19.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/0cd0f1dc5495675a6d38b654bae3c347/transformed/core-1.19.1/AndroidManifest.xml:24:9-44
+96
+97    <uses-permission android:name="com.filbanfi.walkyourtime.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+97-->[androidx.core:core:1.19.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/0cd0f1dc5495675a6d38b654bae3c347/transformed/core-1.19.1/AndroidManifest.xml:26:5-97
+97-->[androidx.core:core:1.19.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/0cd0f1dc5495675a6d38b654bae3c347/transformed/core-1.19.1/AndroidManifest.xml:26:22-94
+98
+99    <application
+99-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:74:5-160:19
+100        android:name="com.filbanfi.walkyourtime.App"
+100-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:75:9-28
+101        android:allowBackup="true"
+101-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:76:9-35
+102        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+102-->[androidx.core:core:1.19.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/0cd0f1dc5495675a6d38b654bae3c347/transformed/core-1.19.1/AndroidManifest.xml:28:18-86
+103        android:debuggable="true"
+104        android:extractNativeLibs="false"
+104-->INJECTED
+105        android:icon="@mipmap/ic_launcher"
+105-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:77:9-43
+106        android:label="@string/app_name"
+106-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:78:9-41
+107        android:roundIcon="@mipmap/ic_launcher_round"
+107-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:79:9-54
+108        android:supportsRtl="true"
+108-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:80:9-35
+109        android:theme="@style/Theme.WalkYourTime" >
+109-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:81:9-50
+110
+111        <!-- Onboarding -->
+112        <activity
+112-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:84:9-86:40
+113            android:name="com.filbanfi.walkyourtime.OnboardingActivity"
+113-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:85:13-47
+114            android:exported="false" />
+114-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:86:13-37
+115
+116        <!-- Schermata bloccata -->
+117        <activity
+117-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:89:9-93:49
+118            android:name="com.filbanfi.walkyourtime.BlockedActivity"
+118-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:90:13-44
+119            android:excludeFromRecents="true"
+119-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:93:13-46
+120            android:exported="false"
+120-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:91:13-37
+121            android:launchMode="singleTask" />
+121-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:92:13-44
+122
+123        <!-- Main -->
+124        <activity
+124-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:96:9-103:20
+125            android:name="com.filbanfi.walkyourtime.MainActivity"
+125-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:97:13-41
+126            android:exported="true" >
+126-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:98:13-36
+127            <intent-filter>
+127-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:99:13-102:29
+128                <action android:name="android.intent.action.MAIN" />
+128-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:13-65
+128-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:16:21-62
+129
+130                <category android:name="android.intent.category.LAUNCHER" />
+130-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:101:17-77
+130-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:101:27-74
+131            </intent-filter>
+132        </activity>
+133
+134        <!-- Impostazioni -->
+135        <activity
+135-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:106:9-108:40
+136            android:name="com.filbanfi.walkyourtime.SettingsActivity"
+136-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:107:13-45
+137            android:exported="false" />
+137-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:108:13-37
+138
+139        <!--
+140             Receiver per le azioni delle notifiche (es. stop servizio in background).
+141             Necessario anche se il servizio foreground arriva nella v2.0.
+142        -->
+143        <receiver
+143-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:112:9-114:40
+144            android:name="com.filbanfi.walkyourtime.NotificationActionReceiver"
+144-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:113:13-55
+145            android:exported="false" />
+145-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:114:13-37
+146
+147        <!-- Step Counter Foreground Service -->
+148        <service
+148-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:117:9-120:54
+149            android:name="com.filbanfi.walkyourtime.StepCounterService"
+149-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:118:13-47
+150            android:exported="false"
+150-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:119:13-37
+151            android:foregroundServiceType="health" />
+151-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:120:13-51
+152
+153        <!-- Accessibility Service -->
+154        <service
+154-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:123:9-134:19
+155            android:name="com.filbanfi.walkyourtime.ScreenTimeAccessibilityService"
+155-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:124:13-59
+156            android:exported="false"
+156-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:125:13-37
+157            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE" >
+157-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:126:13-79
+158            <intent-filter>
+158-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:128:13-130:29
+159                <action android:name="android.accessibilityservice.AccessibilityService" />
+159-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:129:17-92
+159-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:129:25-89
+160            </intent-filter>
+161
+162            <meta-data
+162-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:131:13-133:72
+163                android:name="android.accessibilityservice"
+163-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:132:17-60
+164                android:resource="@xml/accessibility_service_config" />
+164-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:133:17-69
+165        </service>
+166
+167        <!-- Health Connect: Permissions Rationale Activity -->
+168        <activity
+168-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:137:9-146:20
+169            android:name="com.filbanfi.walkyourtime.PermissionsRationaleActivity"
+169-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:138:13-57
+170            android:exported="true" >
+170-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:139:13-36
+171            <intent-filter>
+171-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:140:13-142:29
+172                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE" />
+172-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:9:13-88
+172-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:9:21-85
+173            </intent-filter>
+174
+175            <meta-data
+175-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:143:13-145:64
+176                android:name="health_permissions"
+176-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:144:17-50
+177                android:resource="@array/health_permissions" />
+177-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:145:17-61
+178        </activity> <!-- Activity alias per Android 14+ (targetSdkVersion >= 34) -->
+179        <activity-alias
+179-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:149:9-158:26
+180            android:name="com.filbanfi.walkyourtime.ViewPermissionUsageActivity"
+180-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:150:13-55
+181            android:exported="true"
+181-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:151:13-36
+182            android:permission="android.permission.START_VIEW_PERMISSION_USAGE"
+182-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:153:13-80
+183            android:targetActivity="com.filbanfi.walkyourtime.PermissionsRationaleActivity" >
+183-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:152:13-67
+184            <intent-filter>
+184-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:154:13-157:29
+185                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE" />
+185-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:155:17-86
+185-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:155:25-83
+186
+187                <category android:name="android.intent.category.HEALTH_PERMISSIONS" />
+187-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:156:17-87
+187-->/home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/AndroidManifest.xml:156:27-84
+188            </intent-filter>
+189        </activity-alias>
+190
+191        <service
+191-->[androidx.health.connect:connect-client:1.1.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ca360206465dd541d1f07a944ca0c0a0/transformed/jetified-connect-client-1.1.0/AndroidManifest.xml:24:9-32:19
+192            android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService"
+192-->[androidx.health.connect:connect-client:1.1.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ca360206465dd541d1f07a944ca0c0a0/transformed/jetified-connect-client-1.1.0/AndroidManifest.xml:25:13-96
+193            android:enabled="true"
+193-->[androidx.health.connect:connect-client:1.1.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ca360206465dd541d1f07a944ca0c0a0/transformed/jetified-connect-client-1.1.0/AndroidManifest.xml:26:13-35
+194            android:exported="true" >
+194-->[androidx.health.connect:connect-client:1.1.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ca360206465dd541d1f07a944ca0c0a0/transformed/jetified-connect-client-1.1.0/AndroidManifest.xml:27:13-36
+195            <intent-filter>
+195-->[androidx.health.connect:connect-client:1.1.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ca360206465dd541d1f07a944ca0c0a0/transformed/jetified-connect-client-1.1.0/AndroidManifest.xml:29:13-31:29
+196                <action android:name="androidx.health.platform.client.ACTION_BIND_SDK_SERVICE" />
+196-->[androidx.health.connect:connect-client:1.1.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ca360206465dd541d1f07a944ca0c0a0/transformed/jetified-connect-client-1.1.0/AndroidManifest.xml:30:17-98
+196-->[androidx.health.connect:connect-client:1.1.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ca360206465dd541d1f07a944ca0c0a0/transformed/jetified-connect-client-1.1.0/AndroidManifest.xml:30:25-95
+197            </intent-filter>
+198        </service>
+199
+200        <activity
+200-->[androidx.compose.ui:ui-tooling-android:1.12.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/6e57291c1efbb435086605e490a4e0a5/transformed/jetified-ui-tooling/AndroidManifest.xml:23:9-25:39
+201            android:name="androidx.compose.ui.tooling.PreviewActivity"
+201-->[androidx.compose.ui:ui-tooling-android:1.12.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/6e57291c1efbb435086605e490a4e0a5/transformed/jetified-ui-tooling/AndroidManifest.xml:24:13-71
+202            android:exported="true" />
+202-->[androidx.compose.ui:ui-tooling-android:1.12.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/6e57291c1efbb435086605e490a4e0a5/transformed/jetified-ui-tooling/AndroidManifest.xml:25:13-36
+203
+204        <uses-library
+204-->[androidx.window:window:1.5.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/afd5a2adac8ba280162e18ae4d6205ae/transformed/jetified-window-1.5.0/AndroidManifest.xml:23:9-25:40
+205            android:name="androidx.window.extensions"
+205-->[androidx.window:window:1.5.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/afd5a2adac8ba280162e18ae4d6205ae/transformed/jetified-window-1.5.0/AndroidManifest.xml:24:13-54
+206            android:required="false" />
+206-->[androidx.window:window:1.5.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/afd5a2adac8ba280162e18ae4d6205ae/transformed/jetified-window-1.5.0/AndroidManifest.xml:25:13-37
+207        <uses-library
+207-->[androidx.window:window:1.5.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/afd5a2adac8ba280162e18ae4d6205ae/transformed/jetified-window-1.5.0/AndroidManifest.xml:26:9-28:40
+208            android:name="androidx.window.sidecar"
+208-->[androidx.window:window:1.5.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/afd5a2adac8ba280162e18ae4d6205ae/transformed/jetified-window-1.5.0/AndroidManifest.xml:27:13-51
+209            android:required="false" />
+209-->[androidx.window:window:1.5.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/afd5a2adac8ba280162e18ae4d6205ae/transformed/jetified-window-1.5.0/AndroidManifest.xml:28:13-37
+210
+211        <provider
+211-->[androidx.emoji2:emoji2:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/0088f1e1c08426aa27a368f805dd124e/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+212            android:name="androidx.startup.InitializationProvider"
+212-->[androidx.emoji2:emoji2:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/0088f1e1c08426aa27a368f805dd124e/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:25:13-67
+213            android:authorities="com.filbanfi.walkyourtime.androidx-startup"
+213-->[androidx.emoji2:emoji2:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/0088f1e1c08426aa27a368f805dd124e/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:26:13-68
+214            android:exported="false" >
+214-->[androidx.emoji2:emoji2:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/0088f1e1c08426aa27a368f805dd124e/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:27:13-37
+215            <meta-data
+215-->[androidx.emoji2:emoji2:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/0088f1e1c08426aa27a368f805dd124e/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+216                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+216-->[androidx.emoji2:emoji2:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/0088f1e1c08426aa27a368f805dd124e/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
+217                android:value="androidx.startup" />
+217-->[androidx.emoji2:emoji2:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/0088f1e1c08426aa27a368f805dd124e/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
+218            <meta-data
+218-->[androidx.lifecycle:lifecycle-process:2.11.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/5522db6f6c5d660488296167d0bbb9db/transformed/jetified-lifecycle-process-2.11.0/AndroidManifest.xml:29:13-31:52
+219                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+219-->[androidx.lifecycle:lifecycle-process:2.11.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/5522db6f6c5d660488296167d0bbb9db/transformed/jetified-lifecycle-process-2.11.0/AndroidManifest.xml:30:17-78
+220                android:value="androidx.startup" />
+220-->[androidx.lifecycle:lifecycle-process:2.11.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/5522db6f6c5d660488296167d0bbb9db/transformed/jetified-lifecycle-process-2.11.0/AndroidManifest.xml:31:17-49
+221            <meta-data
+221-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+222                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+222-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+223                android:value="androidx.startup" />
+223-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+224        </provider>
+225
+226        <activity
+226-->[androidx.compose.ui:ui-test-manifest:1.12.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/ef5f15d91061d2cb1218986cf84927cb/transformed/jetified-ui-test-manifest-1.12.1/AndroidManifest.xml:23:9-26:79
+227            android:name="androidx.activity.ComponentActivity"
+227-->[androidx.compose.ui:ui-test-manifest:1.12.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/ef5f15d91061d2cb1218986cf84927cb/transformed/jetified-ui-test-manifest-1.12.1/AndroidManifest.xml:24:13-63
+228            android:exported="true"
+228-->[androidx.compose.ui:ui-test-manifest:1.12.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/ef5f15d91061d2cb1218986cf84927cb/transformed/jetified-ui-test-manifest-1.12.1/AndroidManifest.xml:25:13-36
+229            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+229-->[androidx.compose.ui:ui-test-manifest:1.12.1] /home/filbanfi/.gradle/caches/9.6.0/transforms/ef5f15d91061d2cb1218986cf84927cb/transformed/jetified-ui-test-manifest-1.12.1/AndroidManifest.xml:26:13-76
+230
+231        <receiver
+231-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+232            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+232-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+233            android:directBootAware="false"
+233-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+234            android:enabled="true"
+234-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+235            android:exported="true"
+235-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+236            android:permission="android.permission.DUMP" >
+236-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+237            <intent-filter>
+237-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+238                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+238-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+238-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+239            </intent-filter>
+240            <intent-filter>
+240-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+241                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+241-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+241-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+242            </intent-filter>
+243            <intent-filter>
+243-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+244                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+244-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+244-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+245            </intent-filter>
+246            <intent-filter>
+246-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+247                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+247-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+247-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/filbanfi/.gradle/caches/9.6.0/transforms/ab1604c673ef3a41a5d206a766c72464/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+248            </intent-filter>
+249        </receiver>
+250    </application>
+251
+252</manifest>
