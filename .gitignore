@@ -1,0 +1,77 @@
+# ============================================
+# ANDROID - Build outputs
+# ============================================
+*.apk
+*.aab
+*.ap_
+*.aar
+*.dex
+
+# ============================================
+# ANDROID - Generated folders
+# ============================================
+build/
+app/build/
+app/release/
+captures/
+.cxx/
+.externalNativeBuild/
+.merged_res_blame_folder/
+
+# ============================================
+# GRADLE
+# ============================================
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ============================================
+# LOCAL CONFIG (machine-specific)
+# ============================================
+local.properties
+gradle.properties
+
+# ============================================
+# IDE FILES (Android Studio / IntelliJ)
+# ============================================
+.idea/
+*.iml
+*.ipr
+*.iws
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# ============================================
+# OS FILES
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+*.swo
+
+# ============================================
+# SENSITIVE - Keystores & Credentials
+# ============================================
+*.jks
+*.keystore
+*.pepk
+google-services.json
+*.p12
+
+# ============================================
+# LOGS & REPORTS
+# ============================================
+*.log
+build/reports/
+build/outputs/
+
+# ============================================
+# MISC
+# ============================================
+folder-tree.txt
+*.orig
