@@ -1,9 +1,0 @@
-com.filbanfi.walkyourtime.app-pngs-0 /home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/build/generated/res/pngs/release
-com.filbanfi.walkyourtime.app-updated_navigation_xml-1 /home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/build/generated/updated_navigation_xml/release
-com.filbanfi.walkyourtime.app-packageReleaseResources-2 /home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
-com.filbanfi.walkyourtime.app-packageReleaseResources-3 /home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
-com.filbanfi.walkyourtime.app-merged-not-compiled-resources-4 /home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/build/intermediates/merged-not-compiled-resources/release
-com.filbanfi.walkyourtime.app-release-5 /home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/build/intermediates/merged_res/release/mergeReleaseResources
-com.filbanfi.walkyourtime.app-main-6 /home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/main/res
-com.filbanfi.walkyourtime.app-release-7 /home/filbanfi/Documents/WalkYourTime-1.0-Antilope/app/src/release/res
-gradleHome-0 /home/filbanfi/.gradle
