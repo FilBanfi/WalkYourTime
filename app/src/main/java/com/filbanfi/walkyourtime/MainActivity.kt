@@ -102,6 +102,10 @@ class MainActivity : AppCompatActivity() {
             return
         }
 
+        if (!prefs.getBoolean(PrefsKeys.KEY_SETUP_COMPLETE, false)) {
+            prefs.edit { putBoolean(PrefsKeys.KEY_SETUP_COMPLETE, true) }
+        }
+
         stepsPerMinuteRatio = prefs.getInt(PrefsKeys.KEY_STEPS_PER_MINUTE, DEFAULT_STEPS_PER_MINUTE)
         isBlockingEnabled = prefs.getBoolean(PrefsKeys.KEY_BLOCKING_ENABLED, true)
         loadAndValidateTodayData()

@@ -40,10 +40,8 @@ fun BlockedScreen(
     ) {
         Spacer(modifier = Modifier.height(32.dp))
 
-        val isLeonida = com.filbanfi.walkyourtime.ui.theme.LocalIsLeonidaTheme.current
-        val heroDrawable = if (isLeonida) R.drawable.blocked_hero_leonida else R.drawable.blocked_hero
         Image(
-            painter = painterResource(heroDrawable),
+            painter = painterResource(R.drawable.blocked_hero),
             contentDescription = null,
             modifier = Modifier
                 .fillMaxWidth()

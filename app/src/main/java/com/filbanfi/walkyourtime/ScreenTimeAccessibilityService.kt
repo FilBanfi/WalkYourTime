@@ -46,21 +46,6 @@ class ScreenTimeAccessibilityService : AccessibilityService() {
             "com.google.android.gms",
             "com.google.android.as",
             
-            // Manufacturers Infrastructure
-            "com.samsung.android",
-            "com.sec.android",
-            "com.miui",
-            "com.xiaomi",
-            "com.coloros",
-            "com.oppo",
-            "com.vivo",
-            "com.oneplus",
-            "com.huawei",
-            "com.asus",
-            "com.motorola",
-            "com.sonymobile",
-            "com.lge",
-            
             // Keyboards & Input
             "com.samsung.android.honeyboard",
             "com.sec.android.inputmethod",
@@ -74,6 +59,8 @@ class ScreenTimeAccessibilityService : AccessibilityService() {
         private val ALWAYS_WHITELISTED_EXACT = setOf(
             "android",
             "com.samsung.android.controlpanel",
+            "com.samsung.android.incallui",
+            "com.samsung.android.systemui",
             "com.sec.android.app.launcher"
         )
 
@@ -265,7 +252,9 @@ class ScreenTimeAccessibilityService : AccessibilityService() {
 
     private fun isBlockingEnabled(): Boolean = walkPrefs.getBoolean(PrefsKeys.KEY_BLOCKING_ENABLED, true)
 
-    private fun isSetupComplete(): Boolean = walkPrefs.getBoolean(PrefsKeys.KEY_SETUP_COMPLETE, false)
+    private fun isSetupComplete(): Boolean =
+        walkPrefs.getBoolean(PrefsKeys.KEY_SETUP_COMPLETE, false) ||
+                walkPrefs.getBoolean(PrefsKeys.KEY_ONBOARDING_SHOWN, false)
 
     private fun calculateRemainingMinutes(): Long {
         checkDayChangeIfNeeded()
@@ -276,10 +265,15 @@ class ScreenTimeAccessibilityService : AccessibilityService() {
 
     private fun saveData() {
         checkDayChangeIfNeeded()
+        val remaining = calculateRemainingMinutes()
         screenPrefs.edit().apply {
             putLong(PrefsKeys.KEY_SCREEN_TIME, todayScreenTime)
             putString(PrefsKeys.KEY_LAST_DATE, lastSavedDate)
             putString(PrefsKeys.KEY_CURRENT_APP, currentApp)
+            apply()
+        }
+        walkPrefs.edit().apply {
+            putLong(PrefsKeys.KEY_REMAINING_SCREEN_TIME, remaining)
             apply()
         }
     }

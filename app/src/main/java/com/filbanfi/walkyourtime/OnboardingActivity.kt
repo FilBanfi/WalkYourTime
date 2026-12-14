@@ -95,6 +95,7 @@ class OnboardingActivity : AppCompatActivity() {
                     onFinish = {
                         prefs.edit {
                             putBoolean(KEY_ONBOARDING_SHOWN, true)
+                            putBoolean(PrefsKeys.KEY_SETUP_COMPLETE, true)
                         }
                         goToMainAndFinish()
                     }

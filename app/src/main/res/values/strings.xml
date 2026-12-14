@@ -346,10 +346,6 @@
     <string name="android_12_plus">Android 12+</string>
     <string name="notification_time_ended">End</string>
 
-    <!-- Leonida Theme -->
-    <string name="theme_family_leonida" translatable="false">Leonida</string>
-    <string name="theme_variant_vice_city" translatable="false">Vice City</string>
-
     <!-- Health Connect Rationale Screen -->
     <string name="health_rationale_title">Why does WalkYourTime need access to your steps?</string>
     <string name="health_rationale_desc">WalkYourTime reads your step count from Health Connect to calculate how much screen time you\'ve earned by walking.\n\nYour step data stays on your device and is never shared with anyone. No other health data is accessed.</string>

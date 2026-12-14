@@ -203,10 +203,8 @@ private fun WalkYourTimeContent(
                     .padding(32.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                val isLeonida = LocalIsLeonidaTheme.current
-                val heroDrawable = if (isLeonida) R.drawable.main_hero_leonida else R.drawable.main_hero
                 Image(
-                    painter = painterResource(heroDrawable),
+                    painter = painterResource(R.drawable.main_hero),
                     contentDescription = null,
                     modifier = Modifier
                         .height(180.dp)

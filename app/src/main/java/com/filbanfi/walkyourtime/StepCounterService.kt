@@ -39,10 +39,11 @@ class StepCounterService : LifecycleService(), SensorEventListener {
     private var hcPollingJob: kotlinx.coroutines.Job? = null
 
     private val prefsListener = SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
-        if (key == PrefsKeys.KEY_DYNAMIC_NOTIFICATIONS) {
-            updateNotification()
-        } else if (key == PrefsKeys.KEY_STEP_SOURCE) {
-            setupStepSource()
+        when (key) {
+            PrefsKeys.KEY_DYNAMIC_NOTIFICATIONS,
+            PrefsKeys.KEY_REMAINING_SCREEN_TIME,
+            PrefsKeys.KEY_STEPS_PER_MINUTE -> updateNotification()
+            PrefsKeys.KEY_STEP_SOURCE -> setupStepSource()
         }
     }
 

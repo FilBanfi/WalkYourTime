@@ -516,28 +516,6 @@ val InkVoid_PrimaryContainer = Color(0xFF222222)
 val InkVoid_OnPrimaryContainer = Color(0xFFFFFFFF)
 val InkVoid_Outline = Color(0xFF555555)
 
-// ── 13. Leonida (GTA VI / Vice City Fluo Celebratory Theme) ────────────────
-val Leonida_Accent = Color(0xFFFF2A85)
-
-val Leonida_Primary = Color(0xFFFF2A85)
-val Leonida_OnPrimary = Color(0xFFFFFFFF)
-val Leonida_PrimaryContainer = Color(0xFF8A0050)
-val Leonida_OnPrimaryContainer = Color(0xFFFFD6EC)
-val Leonida_Secondary = Color(0xFF00E5FF)
-val Leonida_OnSecondary = Color(0xFF10002B)
-val Leonida_SecondaryContainer = Color(0xFF004D56)
-val Leonida_OnSecondaryContainer = Color(0xFFB8F7FF)
-val Leonida_Tertiary = Color(0xFFFF9E00)
-val Leonida_OnTertiary = Color(0xFF10002B)
-val Leonida_TertiaryContainer = Color(0xFF663F00)
-val Leonida_OnTertiaryContainer = Color(0xFFFFE5B8)
-val Leonida_Background = Color(0xFF1B0033)
-val Leonida_Surface = Color(0xFF240046)
-val Leonida_SurfaceVariant = Color(0xFF3C0066)
-val Leonida_OnSurface = Color(0xFFFDE8F6)
-val Leonida_OnSurfaceVariant = Color(0xFFE5B3DE)
-val Leonida_Outline = Color(0xFFFF3399)
-
 // ── Common Roles ────────────────────────────────────────────────────────────
 val ErrorRed = Color(0xFFBA1A1A)
 val OnErrorRed = Color(0xFFFFFFFF)

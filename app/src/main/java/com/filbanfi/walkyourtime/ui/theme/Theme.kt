@@ -366,18 +366,6 @@ val InkVoidScheme = darkColorScheme(
     onSurfaceVariant = InkDark_OnSurfaceVariant, outline = InkVoid_Outline
 )
 
-// 12. Leonida (GTA VI / Vice City Fluo)
-val LeonidaScheme = darkColorScheme(
-    primary = Leonida_Primary, onPrimary = Leonida_OnPrimary, primaryContainer = Leonida_PrimaryContainer, onPrimaryContainer = Leonida_OnPrimaryContainer,
-    secondary = Leonida_Secondary, onSecondary = Leonida_OnSecondary, secondaryContainer = Leonida_SecondaryContainer, onSecondaryContainer = Leonida_OnSecondaryContainer,
-    tertiary = Leonida_Tertiary, onTertiary = Leonida_OnTertiary, tertiaryContainer = Leonida_TertiaryContainer, onTertiaryContainer = Leonida_OnTertiaryContainer,
-    error = ErrorRedDark, onError = OnErrorRedDark, errorContainer = ErrorContainerRedDark, onErrorContainer = OnErrorContainerRedDark,
-    background = Leonida_Background, surface = Leonida_Surface, surfaceVariant = Leonida_SurfaceVariant, onSurface = Leonida_OnSurface,
-    onSurfaceVariant = Leonida_OnSurfaceVariant, outline = Leonida_Outline
-)
-
-val LocalIsLeonidaTheme = staticCompositionLocalOf { false }
-
 
 
 // ─── THEME MODELS & CATALOG ──────────────────────────────────────────────────
@@ -565,17 +553,6 @@ val ThemeFamilies: List<ThemeFamily> = listOf(
             ThemeVariant(20, ThemeModeType.AUTO, R.string.theme_mode_auto, "Auto"),
             ThemeVariant(24, ThemeModeType.AUTO_OLED, R.string.theme_mode_auto_oled, "Auto OLED")
         )
-    ),
-
-    // 12. Leonida
-    ThemeFamily(
-        key = "leonida",
-        titleRes = R.string.theme_family_leonida,
-        fallbackTitle = "Leonida",
-        accentColor = Leonida_Accent,
-        variants = listOf(
-            ThemeVariant(110, ThemeModeType.AUTO, R.string.theme_variant_vice_city, "Vice City")
-        )
     )
 )
 
@@ -585,6 +562,7 @@ fun normalizeThemeId(rawId: Int): Int = when (rawId) {
     6 -> 22 // legacy Forest Nature -> Minimal Ink Dark
     7 -> 82 // legacy Forest Craft -> Warm Mocha Dark
     8 -> 22 // legacy Code -> Minimal Ink Dark
+    110 -> 0 // removed Leonida -> Default (Ethereal)
     in 90..94 -> 22 // removed Cyber Code -> Minimal Ink Dark
     in 100..104 -> 22 // removed Forest Nature -> Minimal Ink Dark
     else -> rawId
@@ -714,20 +692,14 @@ fun WalkYourTimeTheme(
         83 -> MochaVoidScheme
         84 -> if (systemInDark) MochaVoidScheme else MochaLightScheme
 
-        // ── 12. Leonida (GTA VI) ──
-        110 -> LeonidaScheme
-
         else -> if (systemInDark) EtherealNoonScheme else EtherealMintScheme
     }
-
-    val isLeonida = effectiveId == 110
 
     // High Accessibility themes disable bouncy animations for better accessibility
     val animationsEnabled = effectiveId != 4 && effectiveId != 16 && effectiveId != 17
 
     CompositionLocalProvider(
-        LocalExpressiveAnimationsEnabled provides animationsEnabled,
-        LocalIsLeonidaTheme provides isLeonida
+        LocalExpressiveAnimationsEnabled provides animationsEnabled
     ) {
         MaterialTheme(
             colorScheme = colorScheme,
