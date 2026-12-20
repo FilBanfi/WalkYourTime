@@ -4,7 +4,7 @@
 
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/FilBanfi/WalkYourTime)
 [![Language](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/FilBanfi/WalkYourTime)
-[![License](https://img.shields.io/badge/License-GPL--3.0-orange?style=for-the-badge)](https://github.com/FilBanfi/WalkYourTime/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-GPL--3.0-orange?style=for-the-badge)](https://github.com/FilBanfi/WalkYourTime/blob/main/LICENSE.md)
 [![Release](https://img.shields.io/github/v/release/FilBanfi/WalkYourTime?label=Latest&color=blue&style=for-the-badge)](https://github.com/FilBanfi/WalkYourTime/releases/latest)
 
 ---
