@@ -35,12 +35,12 @@ Your phone, your rules. As long as you walk for them.
 
 ## Features
 
-- **Privacy by design** — No data is collected, ever
-- **Lightweight yet modern** — Built on the latest Material 3 standards
-- **Free and Open Source** — The app is entirely yours, GPLv3 licensed
-- **No ads, no paywall, no tracking** — Nothing is locked behind a subscription
-- **Offline-first** — Works without an internet connection
-- **Health Connect support** — Sync steps from your smartwatch or fitness tracker
+- **Privacy by design** - No data is collected, ever
+- **Lightweight yet modern** - Built on the latest Material 3 standards
+- **Free and Open Source** - The app is entirely yours, GPLv3 licensed
+- **No ads, no paywall, no tracking** - Nothing is locked behind a subscription
+- **Offline-first** - Works without an internet connection
+- **Health Connect support** - Sync steps from your smartwatch or fitness tracker
 
 ## Screenshots
 
