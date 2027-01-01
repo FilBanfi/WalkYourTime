@@ -7,7 +7,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -25,30 +24,26 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
-import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.filbanfi.walkyourtime.R
 import com.filbanfi.walkyourtime.ui.theme.expressiveBounce
 
 /**
- * Premium Spotlighting Tutorial Overlay for WalkYourTime.
- *
- * Resolution-proof: measures card height at runtime and positions the card
- * in whichever half of the screen has enough room, with guaranteed clearance
- * from the spotlight cutout. Card content is scrollable so it never clips
- * on very small or unusual aspect-ratio screens.
+ * Spotlighting Tutorial Overlay (Material 3 Expressive Design Pack)
  */
 @Composable
-fun WalkYourTimeTutorialOverlay(
+fun ExpressiveTutorialOverlay(
     step: Int,
+    totalSteps: Int = 5,
+    title: String,
+    description: String,
+    actionText: String = "Next",
     targetBounds: Rect = Rect.Zero,
     isCircle: Boolean = false,
     onNext: () -> Unit,
@@ -57,7 +52,6 @@ fun WalkYourTimeTutorialOverlay(
     val haptic = LocalHapticFeedback.current
     val density = LocalDensity.current
 
-    // Infinite breathing ring animation around the highlighted target
     val infiniteTransition = rememberInfiniteTransition(label = "targetBreathing")
     val breatheAlpha by infiniteTransition.animateFloat(
         initialValue = 0.45f,
@@ -78,49 +72,13 @@ fun WalkYourTimeTutorialOverlay(
         label = "breatheSpread"
     )
 
-    // Tutorial step metadata
-    val stepTitle = when (step) {
-        1 -> stringResource(R.string.tutorial_home_ratio_title)
-        2 -> stringResource(R.string.tutorial_home_settings_title)
-        3 -> stringResource(R.string.tutorial_settings_config_title)
-        4 -> stringResource(R.string.tutorial_settings_integrations_title)
-        5 -> stringResource(R.string.tutorial_settings_control_title)
-        else -> ""
-    }
-
-    val stepDesc = when (step) {
-        1 -> stringResource(R.string.tutorial_home_ratio_desc)
-        2 -> stringResource(R.string.tutorial_home_settings_desc)
-        3 -> stringResource(R.string.tutorial_settings_config_desc)
-        4 -> stringResource(R.string.tutorial_settings_integrations_desc)
-        5 -> stringResource(R.string.tutorial_settings_control_desc)
-        else -> ""
-    }
-
-    val stepIcon: ImageVector = when (step) {
-        1 -> Icons.Default.Tune
-        2 -> Icons.Default.Settings
-        3 -> Icons.Default.Palette
-        4 -> Icons.Default.HealthAndSafety
-        5 -> Icons.Default.PowerSettingsNew
-        else -> Icons.Default.Info
-    }
-
-    val actionBtnText = when (step) {
-        2 -> stringResource(R.string.btn_open_settings)
-        5 -> stringResource(R.string.btn_finish)
-        else -> stringResource(R.string.btn_next)
-    }
-
     val primaryColor = MaterialTheme.colorScheme.primary
-
-    // Track measured card height so we can compute the best slot next frame
     var cardHeightPx by remember { mutableIntStateOf(0) }
 
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .graphicsLayer(alpha = 0.99f) // Needed for BlendMode.Clear cutout
+            .graphicsLayer(alpha = 0.99f)
             .background(Color.Black.copy(alpha = 0.82f))
             .clickable(
                 interactionSource = remember { MutableInteractionSource() },
@@ -135,8 +93,7 @@ fun WalkYourTimeTutorialOverlay(
                     val spreadPx = breatheSpread.dp.toPx()
 
                     if (isCircle) {
-                        val baseRadius =
-                            (targetBounds.width.coerceAtLeast(targetBounds.height) / 2f) + paddingPx
+                        val baseRadius = (targetBounds.width.coerceAtLeast(targetBounds.height) / 2f) + paddingPx
                         drawCircle(
                             color = primaryColor.copy(alpha = breatheAlpha * 0.4f),
                             center = targetBounds.center,
@@ -189,11 +146,9 @@ fun WalkYourTimeTutorialOverlay(
             val screenHeightDp = maxHeight
             val screenHeightPx = with(density) { screenHeightDp.toPx() }
 
-            // Clearance around the spotlight + screen edges (px)
             val clearancePx = with(density) { 16.dp.toPx() }
             val edgeMarginPx = with(density) { 12.dp.toPx() }
 
-            // Spotlight extent
             val spotTop = if (targetBounds != Rect.Zero) targetBounds.top else 0f
             val spotBottom = if (targetBounds != Rect.Zero) targetBounds.bottom else 0f
 
@@ -202,7 +157,6 @@ fun WalkYourTimeTutorialOverlay(
 
             val cardNeededPx = (cardHeightPx + with(density) { 8.dp.toPx() }).coerceAtLeast(1f)
 
-            // Prefer below (natural reading direction); fall back to above if not enough room
             val showBelow = when {
                 targetBounds == Rect.Zero -> true
                 spaceBelowPx >= cardNeededPx -> true
@@ -223,11 +177,9 @@ fun WalkYourTimeTutorialOverlay(
                 (screenHeightDp * 0.45f).coerceIn(160.dp, 360.dp)
             } else {
                 val measuredDp = with(density) { availableSpacePx.toDp() }
-                // Ensure card stays within available area to prevent overlapping the cutout
                 measuredDp.coerceIn(140.dp, screenHeightDp * 0.7f)
             }
 
-            // ── Card placement column ──────────────────────────────────────────
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -242,7 +194,7 @@ fun WalkYourTimeTutorialOverlay(
             ) {
                 Surface(
                     shape = RoundedCornerShape(28.dp),
-                    color = MaterialTheme.colorScheme.surfaceColorAtElevation(4.dp),
+                    color = MaterialTheme.colorScheme.surfaceContainerHigh,
                     tonalElevation = 8.dp,
                     shadowElevation = 16.dp,
                     border = BorderStroke(
@@ -253,7 +205,6 @@ fun WalkYourTimeTutorialOverlay(
                         .fillMaxWidth()
                         .onSizeChanged { cardHeightPx = it.height }
                 ) {
-                    // Inner content is scrollable — no clipping on tiny screens
                     val isCompact = screenHeightDp < 600.dp
                     val hInner = if (screenWidthDp < 360.dp) 16.dp else 24.dp
                     val vInner = if (isCompact) 14.dp else 24.dp
@@ -264,50 +215,28 @@ fun WalkYourTimeTutorialOverlay(
                             .verticalScroll(rememberScrollState())
                             .padding(horizontal = hInner, vertical = vInner)
                     ) {
-                        // ── Header row ──────────────────────────────────────────
                         Row(
                             modifier = Modifier.fillMaxWidth(),
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.SpaceBetween
                         ) {
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                            Surface(
+                                shape = RoundedCornerShape(12.dp),
+                                color = MaterialTheme.colorScheme.primary.copy(alpha = 0.12f)
                             ) {
-                                val iconBadgeSize = if (isCompact) 32.dp else 38.dp
-                                val iconSize = if (isCompact) 16.dp else 20.dp
-                                Surface(
-                                    shape = CircleShape,
-                                    color = MaterialTheme.colorScheme.primaryContainer,
-                                    modifier = Modifier.size(iconBadgeSize)
-                                ) {
-                                    Box(contentAlignment = Alignment.Center) {
-                                        Icon(
-                                            imageVector = stepIcon,
-                                            contentDescription = null,
-                                            tint = MaterialTheme.colorScheme.onPrimaryContainer,
-                                            modifier = Modifier.size(iconSize)
-                                        )
-                                    }
-                                }
-                                Surface(
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = MaterialTheme.colorScheme.primary.copy(alpha = 0.12f)
-                                ) {
-                                    Text(
-                                        text = "$step / 5",
-                                        style = MaterialTheme.typography.labelMedium,
-                                        fontWeight = FontWeight.W900,
-                                        color = MaterialTheme.colorScheme.primary,
-                                        modifier = Modifier.padding(
-                                            horizontal = 10.dp,
-                                            vertical = 4.dp
-                                        )
+                                Text(
+                                    text = "$step / $totalSteps",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    fontWeight = FontWeight.W900,
+                                    color = MaterialTheme.colorScheme.primary,
+                                    modifier = Modifier.padding(
+                                        horizontal = 10.dp,
+                                        vertical = 4.dp
                                     )
-                                }
+                                )
                             }
 
-                            if (onSkip != null && step < 5) {
+                            if (onSkip != null && step < totalSteps) {
                                 TextButton(
                                     onClick = {
                                         haptic.performHapticFeedback(HapticFeedbackType.LongPress)
@@ -316,7 +245,7 @@ fun WalkYourTimeTutorialOverlay(
                                     contentPadding = PaddingValues(horizontal = 8.dp, vertical = 4.dp)
                                 ) {
                                     Text(
-                                        text = stringResource(R.string.btn_skip),
+                                        text = "Skip",
                                         style = MaterialTheme.typography.labelMedium,
                                         fontWeight = FontWeight.W700,
                                         color = MaterialTheme.colorScheme.onSurfaceVariant
@@ -327,9 +256,8 @@ fun WalkYourTimeTutorialOverlay(
 
                         Spacer(Modifier.height(if (isCompact) 10.dp else 16.dp))
 
-                        // ── Title ───────────────────────────────────────────────
                         Text(
-                            text = stepTitle,
+                            text = title,
                             style = if (isCompact) MaterialTheme.typography.titleMedium
                                     else MaterialTheme.typography.titleLarge,
                             fontWeight = FontWeight.W900,
@@ -339,9 +267,8 @@ fun WalkYourTimeTutorialOverlay(
 
                         Spacer(Modifier.height(if (isCompact) 4.dp else 8.dp))
 
-                        // ── Description ─────────────────────────────────────────
                         Text(
-                            text = stepDesc,
+                            text = description,
                             style = if (isCompact) MaterialTheme.typography.bodySmall
                                     else MaterialTheme.typography.bodyMedium,
                             fontWeight = FontWeight.W500,
@@ -351,7 +278,6 @@ fun WalkYourTimeTutorialOverlay(
 
                         Spacer(Modifier.height(if (isCompact) 14.dp else 24.dp))
 
-                        // ── Action button ────────────────────────────────────────
                         val buttonInteraction = remember { MutableInteractionSource() }
                         Surface(
                             onClick = {
@@ -373,7 +299,7 @@ fun WalkYourTimeTutorialOverlay(
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Text(
-                                    text = actionBtnText,
+                                    text = actionText,
                                     style = if (isCompact) MaterialTheme.typography.labelLarge
                                             else MaterialTheme.typography.titleMedium,
                                     fontWeight = FontWeight.W900,
@@ -381,7 +307,7 @@ fun WalkYourTimeTutorialOverlay(
                                 )
                                 Spacer(Modifier.width(8.dp))
                                 Icon(
-                                    imageVector = if (step == 5) Icons.Default.Check
+                                    imageVector = if (step == totalSteps) Icons.Default.Check
                                                   else Icons.AutoMirrored.Filled.ArrowForward,
                                     contentDescription = null,
                                     tint = MaterialTheme.colorScheme.onPrimary,
@@ -394,4 +320,29 @@ fun WalkYourTimeTutorialOverlay(
             }
         }
     }
+}
+
+@Composable
+fun WalkYourTimeTutorialOverlay(
+    step: Int,
+    totalSteps: Int = 5,
+    title: String,
+    description: String,
+    actionText: String = "Next",
+    targetBounds: Rect = Rect.Zero,
+    isCircle: Boolean = false,
+    onNext: () -> Unit,
+    onSkip: (() -> Unit)? = null
+) {
+    ExpressiveTutorialOverlay(
+        step = step,
+        totalSteps = totalSteps,
+        title = title,
+        description = description,
+        actionText = actionText,
+        targetBounds = targetBounds,
+        isCircle = isCircle,
+        onNext = onNext,
+        onSkip = onSkip
+    )
 }

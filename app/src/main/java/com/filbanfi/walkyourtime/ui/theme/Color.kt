@@ -3,14 +3,10 @@ package com.filbanfi.walkyourtime.ui.theme
 import androidx.compose.ui.graphics.Color
 
 /**
- * WalkYourTime Premium Palette Suite.
- *
- * Distinct, beautiful, high-contrast themes across the color spectrum.
- * Original untouched themes: Ethereal (Mint, Noon, Void), High Accessibility (Clarity Dark),
- * BETA (Day, Night), Monet.
+ * FilBanfi Premium Palette Suite (Material 3 Expressive)
  */
 
-// ── 1. Ethereal Mint (Light) [UNTOUCHED] ────────────────────────────────────
+// ── 1. Ethereal Mint (Light) ────────────────────────────────────────────────
 val Mint_Primary = Color(0xFF1A8E5F)
 val Mint_OnPrimary = Color(0xFFFFFFFF)
 val Mint_PrimaryContainer = Color(0xFFB4F0D0)
@@ -30,7 +26,7 @@ val Mint_OnSurface = Color(0xFF191C1A)
 val Mint_OnSurfaceVariant = Color(0xFF404943)
 val Mint_Outline = Color(0xFF707973)
 
-// ── 2. Ethereal Noon (Dark) [UNTOUCHED] ─────────────────────────────────────
+// ── 2. Ethereal Noon (Dark) ─────────────────────────────────────────────────
 val Night_Primary = Color(0xFF40B87D)
 val Night_OnPrimary = Color(0xFF003822)
 val Night_PrimaryContainer = Color(0xFF005234)
@@ -50,7 +46,7 @@ val Night_OnSurface = Color(0xFFE1E8E3)
 val Night_OnSurfaceVariant = Color(0xFFBFC9BE)
 val Night_Outline = Color(0xFF89938D)
 
-// ── 3. Ethereal Void (OLED Dark) [UNTOUCHED] ────────────────────────────────
+// ── 3. Ethereal Void (OLED Dark) ────────────────────────────────────────────
 val Void_Primary = Color(0xFF42C282)
 val Void_OnPrimary = Color(0xFF003822)
 val Void_PrimaryContainer = Color(0xFF003220)
@@ -70,20 +66,20 @@ val Void_OnSurface = Color(0xFFE1E8E3)
 val Void_OnSurfaceVariant = Color(0xFFBFC9BE)
 val Void_Outline = Color(0xFF414945)
 
-// ── 4. High Accessibility (Ultra Contrast Dark) [UNTOUCHED] ─────────────────
-val Clarity_Primary = Color(0xFF00FF00) // Pure Bright Green
+// ── 4. High Accessibility ──────────────────────────────────────────────────
+val Clarity_Primary = Color(0xFF00FF00)
 val Clarity_OnPrimary = Color(0xFF000000)
 val Clarity_PrimaryContainer = Color(0xFF004422)
 val Clarity_OnPrimaryContainer = Color(0xFF00FF00)
-val Clarity_Secondary = Color(0xFFFFFF00) // Yellow
+val Clarity_Secondary = Color(0xFFFFFF00)
 val Clarity_OnSecondary = Color(0xFF000000)
 val Clarity_SecondaryContainer = Color(0xFF444400)
 val Clarity_OnSecondaryContainer = Color(0xFFFFFF00)
-val Clarity_Tertiary = Color(0xFF00FFFF) // Cyan
+val Clarity_Tertiary = Color(0xFF00FFFF)
 val Clarity_OnTertiary = Color(0xFF000000)
 val Clarity_TertiaryContainer = Color(0xFF004444)
 val Clarity_OnTertiaryContainer = Color(0xFF00FFFF)
-val Clarity_Error = Color(0xFFFF0000) // Pure Red
+val Clarity_Error = Color(0xFFFF0000)
 val Clarity_OnError = Color(0xFFFFFFFF)
 val Clarity_ErrorContainer = Color(0xFF440000)
 val Clarity_OnErrorContainer = Color(0xFFFF0000)
@@ -94,16 +90,15 @@ val Clarity_OnSurface = Color(0xFFFFFFFF)
 val Clarity_OnSurfaceVariant = Color(0xFFFFFFFF)
 val Clarity_Outline = Color(0xFFFFFFFF)
 
-// ── 4b. High Accessibility (Ultra Contrast Light) ───────────────────────────
-val ClarityLight_Primary = Color(0xFF000000) // Pitch Black
+val ClarityLight_Primary = Color(0xFF000000)
 val ClarityLight_OnPrimary = Color(0xFFFFFFFF)
 val ClarityLight_PrimaryContainer = Color(0xFFE0E0E0)
 val ClarityLight_OnPrimaryContainer = Color(0xFF000000)
-val ClarityLight_Secondary = Color(0xFF002B49) // Deep Contrast Navy
+val ClarityLight_Secondary = Color(0xFF002B49)
 val ClarityLight_OnSecondary = Color(0xFFFFFFFF)
 val ClarityLight_SecondaryContainer = Color(0xFFD0E4F5)
 val ClarityLight_OnSecondaryContainer = Color(0xFF001222)
-val ClarityLight_Tertiary = Color(0xFF5C0011) // Deep Crimson
+val ClarityLight_Tertiary = Color(0xFF5C0011)
 val ClarityLight_OnTertiary = Color(0xFFFFFFFF)
 val ClarityLight_TertiaryContainer = Color(0xFFFFD9DD)
 val ClarityLight_OnTertiaryContainer = Color(0xFF3E0009)
@@ -118,7 +113,7 @@ val ClarityLight_OnSurface = Color(0xFF000000)
 val ClarityLight_OnSurfaceVariant = Color(0xFF000000)
 val ClarityLight_Outline = Color(0xFF000000)
 
-// ── 5. BETA Night [UNTOUCHED] ───────────────────────────────────────────────
+// ── 5. BETA Night ──────────────────────────────────────────────────────────
 val BetaDark_Primary = Color(0xFF8FB87A)
 val BetaDark_OnPrimary = Color(0xFF1B2E1F)
 val BetaDark_PrimaryContainer = Color(0xFF2A4A2E)
@@ -142,7 +137,6 @@ val BetaDark_OnSurface = Color(0xFF8FB87A)
 val BetaDark_OnSurfaceVariant = Color(0xFF7A9B82)
 val BetaDark_Outline = Color(0xFF2A4A2E)
 
-// ── 5b. BETA Day [UNTOUCHED] ────────────────────────────────────────────────
 val BetaLight_Primary = Color(0xFF2D4A2F)
 val BetaLight_OnPrimary = Color(0xFFFFFFFF)
 val BetaLight_PrimaryContainer = Color(0xFFC8D8C8)
@@ -166,7 +160,7 @@ val BetaLight_OnSurface = Color(0xFF2D4A2F)
 val BetaLight_OnSurfaceVariant = Color(0xFF536356)
 val BetaLight_Outline = Color(0xFFC8D8C8)
 
-// ── 6. Sunset Amber (Warm Radiant Gold & Citrus Orange) ───────────────────────
+// ── 6. Sunset Amber ────────────────────────────────────────────────────────
 val Sunset_Accent = Color(0xFFE65100)
 
 val SunsetLight_Primary = Color(0xFFB24A00)
@@ -216,7 +210,7 @@ val SunsetVoid_PrimaryContainer = Color(0xFF4E2200)
 val SunsetVoid_OnPrimaryContainer = Color(0xFFFFDCC2)
 val SunsetVoid_Outline = Color(0xFF5C473E)
 
-// ── 7. Ocean Deep (Cobalt Blue & Aqua Marine) ───────────────────────────────
+// ── 7. Ocean Deep ──────────────────────────────────────────────────────────
 val Ocean_Accent = Color(0xFF0284C7)
 
 val OceanLight_Primary = Color(0xFF00639B)
@@ -266,7 +260,7 @@ val OceanVoid_PrimaryContainer = Color(0xFF003557)
 val OceanVoid_OnPrimaryContainer = Color(0xFFCEE5FF)
 val OceanVoid_Outline = Color(0xFF3F4954)
 
-// ── 8. Cyber Neon (Electric Purple, Synthwave & Magenta) ─────────────────────
+// ── 8. Cyber Neon ──────────────────────────────────────────────────────────
 val Cyber_Accent = Color(0xFF9333EA)
 
 val CyberLight_Primary = Color(0xFF733FE7)
@@ -316,7 +310,7 @@ val CyberVoid_PrimaryContainer = Color(0xFF3E1085)
 val CyberVoid_OnPrimaryContainer = Color(0xFFECDCFF)
 val CyberVoid_Outline = Color(0xFF534661)
 
-// ── 9. Crimson Rose (Velvet Ruby & Cherry Red) ──────────────────────────────
+// ── 9. Crimson Rose ────────────────────────────────────────────────────────
 val Crimson_Accent = Color(0xFFE11D48)
 
 val CrimsonLight_Primary = Color(0xFFB31B38)
@@ -366,7 +360,7 @@ val CrimsonVoid_PrimaryContainer = Color(0xFF66001B)
 val CrimsonVoid_OnPrimaryContainer = Color(0xFFFFD9DC)
 val CrimsonVoid_Outline = Color(0xFF593E42)
 
-// ── 10. Nordic Frost (Glacier Ice & Arctic Teal) ─────────────────────────────
+// ── 10. Nordic Frost ─────────────────────────────────────────────────────────
 val Frost_Accent = Color(0xFF06B6D4)
 
 val FrostLight_Primary = Color(0xFF006877)
@@ -416,7 +410,7 @@ val FrostVoid_PrimaryContainer = Color(0xFF003D47)
 val FrostVoid_OnPrimaryContainer = Color(0xFFA5EEFF)
 val FrostVoid_Outline = Color(0xFF3B494D)
 
-// ── 11. Warm Mocha (Roasted Espresso & Caramel Latte) ───────────────────────
+// ── 11. Warm Mocha ───────────────────────────────────────────────────────────
 val Mocha_Accent = Color(0xFFD97706)
 
 val MochaLight_Primary = Color(0xFF865319)

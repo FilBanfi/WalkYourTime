@@ -14,16 +14,8 @@ import androidx.graphics.shapes.RoundedPolygon
 import androidx.graphics.shapes.toPath
 
 /**
- * Shapes per Material 3 Expressive (WalkYourTime 2.0)
+ * Material 3 Expressive squircle shape using androidx.graphics.shapes.
  */
-val ExpressiveShapes = Shapes(
-    extraSmall = RoundedCornerShape(8.dp),
-    small = RoundedCornerShape(12.dp),
-    medium = RoundedCornerShape(16.dp),
-    large = RoundedCornerShape(28.dp),
-    extraLarge = RoundedCornerShape(36.dp)
-)
-
 class SquircleShape(private val cornerScale: Float = 0.6f) : Shape {
     override fun createOutline(
         size: Size,
@@ -48,3 +40,20 @@ class SquircleShape(private val cornerScale: Float = 0.6f) : Shape {
 }
 
 fun squircleShape(cornerScale: Float = 0.6f): Shape = SquircleShape(cornerScale)
+
+object ExpressiveShapeTokens {
+    val extraSmall: Shape = RoundedCornerShape(4.dp)
+    val small: Shape = RoundedCornerShape(8.dp)
+    val medium: Shape = SquircleShape(0.25f)
+    val large: Shape = SquircleShape(0.4f)
+    val extraLarge: Shape = SquircleShape(0.6f)
+    val pill: Shape = SquircleShape(1.0f)
+}
+
+val ExpressiveShapes = Shapes(
+    extraSmall = RoundedCornerShape(4.dp),
+    small = RoundedCornerShape(8.dp),
+    medium = RoundedCornerShape(12.dp),
+    large = RoundedCornerShape(16.dp),
+    extraLarge = RoundedCornerShape(24.dp)
+)
